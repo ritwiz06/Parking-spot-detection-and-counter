@@ -9,7 +9,8 @@ venv/
 env/
 
 #Data
-data/
+data/data
+data/clf-data
 *.mp4
 
 # Build / packaging
@@ -29,8 +30,8 @@ dist/
 # OS
 .DS_Store
 
-# Project data
-data/
+
 
 # Local logs / caches
 *.log
+data/
